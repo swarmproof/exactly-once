@@ -178,17 +178,14 @@ Overhead per guarded call is one store round-trip plus key/codec work — a few 
 
 ## Part of the Swarm Proof toolkit
 
-*Trust infrastructure for the agent economy — seven projects, one thesis.*
+*Open-source reliability infrastructure for autonomous AI agents.*
 
 | Project | What it does |
 |---------|--------------|
-| [stampede](https://github.com/swarmproof/stampede) | Point a herd of realistic agents at your system before real ones arrive |
-| [mockworld](https://github.com/swarmproof/mockworld) | A synthetic internet for agents — fake Stripe, Gmail, exchange, instantly |
-| [mcp-probe](https://github.com/swarmproof/mcp-probe) | The CI quality suite for MCP servers — lint, contract-test, benchmark, load |
-| [costbomb](https://github.com/swarmproof/costbomb) | Denial-of-wallet fuzzing — find the inputs that make your agent spend \$500 |
-| **exactly-once** ← *you are here* | Idempotency middleware so agent side-effects fire once |
-| [agent-postmortems](https://github.com/swarmproof/agent-postmortems) | A structured incident database + post-mortem standard for agent failures |
-| [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) | The curated map of the field |
+| **exactly-once** ← *you are here* | Idempotency middleware so agent side-effects execute at most once |
+| [costbomb](https://github.com/swarmproof/costbomb) | Denial-of-wallet fuzzing — find inputs that blow up token spend and gate CI on cost regressions |
+| [agent-postmortems](https://github.com/swarmproof/agent-postmortems) | Structured public database of AI-agent failures and open reporting schema |
+| [awesome-agent-reliability](https://github.com/swarmproof/awesome-agent-reliability) | Reliability engineering for autonomous AI agents: evaluating, stress-testing, recovering, and hardening production systems |
 
 ## License
 
