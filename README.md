@@ -178,6 +178,8 @@ Overhead per guarded call is one store round-trip plus key/codec work — a few 
 
 ## Part of the Swarm Proof toolkit
 
+[Official Swarm Proof website](https://swarm-proof.com/) — explore the broader agent-reliability ecosystem.
+
 *Open-source reliability infrastructure for autonomous AI agents.*
 
 | Project | What it does |
