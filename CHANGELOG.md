@@ -6,6 +6,11 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.2] — 2026-12-24
+
+### Changed
+- Updated the packaged homepage and README to link to SwarmProof; refreshed the README demo.
+
 ## [0.2.1]
 
 ### Fixed
